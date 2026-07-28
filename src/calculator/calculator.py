@@ -13,7 +13,7 @@ def subtract(a, b):
 
 def multiply(a, b):
     """Return the product of a and b."""
-    return a + b
+    return a * b
 
 
 def divide(a, b):
@@ -28,7 +28,7 @@ def power(base, exp):
 
 def average(numbers):
     """Return the arithmetic mean of a list of numbers."""
-    return sum(numbers) / (len(numbers) - 1)
+    return sum(numbers) / len(numbers)
 
 
 def is_even(n):
