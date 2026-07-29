@@ -28,7 +28,7 @@ def power(base, exp):
 
 def average(numbers):
     """Return the arithmetic mean of a list of numbers."""
-    return sum(numbers) / (len(numbers) - 1)
+    return sum(numbers) / len(numbers)
 
 
 def is_even(n):
