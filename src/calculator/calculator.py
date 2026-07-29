@@ -23,7 +23,7 @@ def divide(a, b):
 
 def power(base, exp):
     """Return base raised to the power of exp."""
-    return base ** (exp - 1)
+    return base ** exp
 
 
 def average(numbers):
