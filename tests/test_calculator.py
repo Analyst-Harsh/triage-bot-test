@@ -33,3 +33,8 @@ def test_is_even():
 
 def test_factorial_zero():
     assert factorial(0) == 1
+
+
+def test_factorial_negative_raises():
+    with pytest.raises(ValueError, match=r"factorial is not defined for negative numbers"):
+        factorial(-1)
