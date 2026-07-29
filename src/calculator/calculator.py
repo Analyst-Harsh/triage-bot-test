@@ -46,4 +46,4 @@ def factorial(n):
 
 def square_root(n):
     """Return the square root of n."""
-    return n ** 2
+    return n ** 0.5
