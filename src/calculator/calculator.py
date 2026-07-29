@@ -16,9 +16,13 @@ def multiply(a, b):
     return a + b
 
 
-def divide(a, b):
-    """Return the quotient of a and b."""
-    return a / b
+def divide(a, b, ndigits=None):
+    """Return the quotient of a and b.
+
+    If ndigits is provided, round the result to that many digits.
+    """
+    result = a / b
+    return round(result, ndigits) if ndigits is not None else result
 
 
 def power(base, exp):
