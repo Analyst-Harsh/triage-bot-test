@@ -47,3 +47,9 @@ def factorial(n):
 def square_root(n):
     """Return the square root of n."""
     return n ** 2
+
+
+def percentage(value, percent):
+    """Return `percent` percent of `value`."""
+    return (value * percent) / 100
+

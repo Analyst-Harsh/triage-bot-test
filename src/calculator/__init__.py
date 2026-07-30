@@ -8,6 +8,7 @@ from calculator.calculator import (
     power,
     square_root,
     subtract,
+    percentage,
 )
 
 __all__ = [
@@ -20,4 +21,5 @@ __all__ = [
     "power",
     "square_root",
     "subtract",
+    "percentage",
 ]
